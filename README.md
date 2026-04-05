@@ -5,8 +5,8 @@ Detta projekt är nu uppsatt som en **minimal, körbar webbplats** som går att 
 ## Innehåll
 
 - `index.html` – startsidan
-- `src/styles.css` – design och layout
-- `src/app.js` – enkel frontend-logik
+- `static/css/style.css` – design och layout
+- `static/js/app.js` – enkel frontend-logik
 - `src/main.py` – lokal server för förhandsvisning
 - `docs/` – anteckningar och publiceringshjälp
 - `.github/workflows/deploy-pages.yml` – förberedelse för GitHub Pages
