@@ -1,13 +1,14 @@
 :root {
-  --bg: #fffaf6;
+  --bg: #f8f4ff;
   --surface: #ffffff;
-  --surface-soft: #fff2e8;
-  --text: #2d1f1a;
-  --muted: #6e5a53;
-  --primary: #c96f4d;
-  --primary-dark: #a95436;
-  --border: #f0ddd2;
-  --shadow: 0 12px 30px rgba(97, 52, 36, 0.08);
+  --surface-soft: #f1ebff;
+  --text: #302845;
+  --muted: #6b6185;
+  --primary: #8a72c5;
+  --primary-dark: #6f58a9;
+  --accent: #e6dcff;
+  --border: #ddd3f6;
+  --shadow: 0 14px 34px rgba(91, 69, 145, 0.12);
 }
 
 * {
@@ -22,7 +23,7 @@ body {
   margin: 0;
   font-family: "Inter", sans-serif;
   color: var(--text);
-  background: linear-gradient(180deg, #fffaf6 0%, #fffdfb 100%);
+  background: linear-gradient(180deg, #f8f4ff 0%, #fdfcff 100%);
 }
 
 .container {
@@ -39,7 +40,7 @@ body {
   top: 0;
   z-index: 10;
   backdrop-filter: blur(10px);
-  background: rgba(255, 250, 246, 0.88);
+  background: rgba(248, 244, 255, 0.9);
   border-bottom: 1px solid var(--border);
 }
 
@@ -75,7 +76,7 @@ body {
   display: inline-block;
   padding: 0.45rem 0.75rem;
   border-radius: 999px;
-  background: #ffe4d6;
+  background: var(--accent);
   color: var(--primary-dark);
   font-weight: 800;
 }
@@ -92,6 +93,10 @@ body {
   font-weight: 600;
 }
 
+.site-nav a:hover {
+  color: var(--primary-dark);
+}
+
 .hero,
 .section {
   padding: 4.5rem 0;
@@ -99,7 +104,7 @@ body {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
+  grid-template-columns: 1.3fr 0.9fr;
   gap: 1.5rem;
   align-items: center;
 }
@@ -119,7 +124,8 @@ body {
 }
 
 .hero-card,
-.info-card {
+.info-card,
+.contact-card {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 20px;
@@ -146,6 +152,7 @@ body {
   border-radius: 999px;
   text-decoration: none;
   font-weight: 700;
+  transition: 0.2s ease;
 }
 
 .button.primary {
@@ -155,12 +162,18 @@ body {
 
 .button.primary:hover {
   background: var(--primary-dark);
+  transform: translateY(-1px);
 }
 
 .button.secondary {
   border: 1px solid var(--border);
   color: var(--text);
   background: var(--surface);
+}
+
+.button.secondary:hover {
+  border-color: var(--primary);
+  color: var(--primary-dark);
 }
 
 .alt {
@@ -188,6 +201,7 @@ body {
   border: 1px solid var(--border);
   border-radius: 16px;
   padding: 1rem;
+  box-shadow: var(--shadow);
 }
 
 .contact-section {
